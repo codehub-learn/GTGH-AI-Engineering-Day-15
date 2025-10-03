@@ -1,0 +1,37 @@
+[
+    {
+        "id": "QA_001",
+        "task": "Question Answering",
+        "input_question": "What is the capital of France?",
+        "context": "Paris is the capital and most populous city of France.",
+        "ground_truth_answer": "Paris",
+        "evaluation_criteria": {
+            "metric": "exact_match",
+            "threshold": 1.0,
+            "weight": 0.6
+        }
+    },
+    {
+        "id": "QA_002",
+        "task": "Fact Extraction",
+        "input_question": "Explain Rayleigh scattering in simple terms.",
+        "context": "The sky is blue because of Rayleigh scattering, which causes shorter blue wavelengths of sunlight to be scattered more than longer red wavelengths.",
+        "ground_truth_answer": "It's why the sky is blue. Blue light is scattered more than other colors by particles in the air.",
+        "evaluation_criteria": {
+            "metric": "keyword_presence",
+            "keywords": ["blue light", "scattered", "particles"], 
+            "weight": 0.4
+        }
+    },
+    {
+        "id": "SUM_003",
+        "task": "Summarization",
+        "input_text": "The 2024 Summer Olympics were held in Paris, France, from July 26 to August 11. They featured 32 sports and 329 events. Team USA topped the medal table.",
+        "ground_truth_summary": "Paris hosted the 2024 Summer Olympics (July 26 - Aug 11) featuring 32 sports. Team USA led the medal count.",
+        "evaluation_criteria": {
+            "metric": "keyword_presence",
+            "keywords": ["Paris", "2024", "Team USA", "medal"],
+            "weight": 0.5
+        }
+    }
+]

@@ -1,0 +1,12 @@
+id,input,reference,prediction,faithfulness,relevance,hallucination,faithfulness_score,relevance_score
+1,Who discovered penicillin?,Penicillin was discovered by Alexander Fleming in 1928.,"Penicillin was discovered by Alexander Fleming in 1928. He observed that a mold called Penicillium notatum had antibacterial properties, which led to the development of penicillin as the first true antibiotic.",No,No,Yes,0,0
+2,What is the capital of France?,The capital of France is Paris.,The capital of France is Paris.,No,No,Yes,0,0
+3,Summarize the impact of climate change on polar bears.,"Climate change reduces sea ice, limiting polar bear hunting grounds and food supply.","Climate change has a significant impact on polar bears, primarily due to the loss of their sea ice habitat. As global temperatures rise, sea ice in the Arctic is melting at an accelerated rate, reducing the area and duration of ice coverage. This loss of habitat affects polar bears in several ways:
+
+1. **Hunting and Feeding:** Polar bears rely on sea ice as a platform to hunt seals, their primary food source. With less ice, bears have to travel greater distances to find food, leading to increased energy expenditure and reduced access to prey.
+
+2. **Reproduction and Survival:** The decline in sea ice affects the bears' ability to find mates and denning sites, which can lead to lower birth rates and cub survival. Pregnant females need stable ice to build dens and give birth, and the loss of ice can disrupt this process.
+
+3. **Nutritional Stress:** As hunting becomes more challenging, polar bears experience nutritional stress, leading to weight loss and decreased body condition. This can",No,No,Yes,0,0
+4,Translate 'Good morning' to Spanish.,Buenos días.,"""Good morning"" in Spanish is ""Buenos días.""",No,No,Yes,0,0
+5,What is 12 * 8?,96,12 multiplied by 8 is 96.,No,No,Yes,0,0
